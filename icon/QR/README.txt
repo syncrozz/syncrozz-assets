@@ -1,0 +1,1 @@
+SYNCROZZ QR Icon Pack\nAll icon assets are generated from the supplied logo. Original proportions, shape, colors, and transparent outer background are preserved.\n\nCopy the files to your website's public/root directory. Reference site.webmanifest from the HTML head and use favicon.svg / favicon.ico as needed.\n
